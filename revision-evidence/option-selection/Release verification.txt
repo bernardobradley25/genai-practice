@@ -1,0 +1,18 @@
+Reflow option-selection follow-up — November 23, 2026
+
+User-observed failure: “option 1 then” received an acknowledgment without a proposal. Reproduced against the published demo before the fix; baseline-live.json records the missing review card. Prior 49-case QA did not cover this wording.
+
+Fix: contextual numbered and natural-language choices now enable proposal preparation. The coach is instructed to offer review immediately after a settled choice. Applying the proposal still requires the Reflow the week button.
+
+Verification:
+- 28 new choice regressions: 11 failed before, all 28 pass after.
+- 57 existing logic regressions and 15 API regressions pass (100 automated checks total).
+- Typecheck and API build pass.
+- Seven live API scenarios pass: option 1 then; 1; the first one; go with option 2; maybe option 1; unavailable option 3; option 1 or 2. First four stage the expected plan; last three stay discussion-only.
+- Browser: real two-turn conversation offered options; “option 1 then” immediately showed the review card. Tuesday remained unchanged before the click. Clicking Reflow the week marked Tuesday missed, reduced the sport-day count to 3, and kept the other sessions unchanged.
+
+Code: https://github.com/bernardobradley25/genai-practice/pull/7
+Release merge: 1299eff3db5c4046de4c19b7576df211b520f806
+Published: https://reflow-training-coach.replit.app/
+
+These are bounded regression results, not a guarantee of every possible natural-language interaction. This follow-up uses synthetic athlete data and AI-assisted testing, not independent participant research. The required demo recording is still outstanding.

@@ -2,6 +2,25 @@
 
 Reflow is a prototype coaching experience for adult amateur athletes balancing running, recreational sport, and strength training.
 
+## Final project December 3 2026
+
+- **Try the prototype:** [Reflow public demo](https://reflow-training-coach.replit.app/). No account is required; use Jordan's fictional week and the sample prompts. Changes reset on refresh.
+- **Read the final PRD:** [Product requirements, feature status, AI role, and evidence](prd-final.md).
+- **Read the reflection:** [Implementation and ethics write-up](implementation-ethics.md).
+- **AI use:** [Current disclosure, including final-writing assistance](ai-use-disclosure.md).
+- **Presentation:** [View/download the one-slide PDF](presentation/reflow-pitch.pdf) or [open the original Google Slides deck](https://docs.google.com/presentation/d/1ewjqkilU5sfqj9IVtgbfVx9vaq-a9L_6Glffo4FP9ZE/edit?slide=id.p1#slide=id.p1).
+- **Tests and feedback:** [Checkpoint test table](#revision-test-results), [reviewer feedback and response](#feedback-and-response), [49-case QA report](revision-evidence/qa-stress/QA%20release%20report.txt), and [option-selection follow-up](revision-evidence/option-selection/README.md).
+
+### Demo Video
+
+[Watch or download the narrated Reflow demo (MP4, 3 minutes 11 seconds)](https://github.com/bernardobradley25/genai-practice/raw/refs/heads/main/presentation/reflow-demo.mp4) · [Subtitle file](presentation/reflow-demo.srt)
+
+The video uses Bernardo's own narration and real prototype captures, edited into a walkthrough. The video and slide PDF are stored in this public repository so reviewers can access these copies without Google sign-in.
+
+These documents describe the existing checkpoint demo. The dated revision records below retain the earlier test results and development history; the PRD also links to the later option-selection fix and its evidence.
+
+**Latest recorded verification (November 23):** 85 logic checks and 15 API checks passed after the option-selection repair, alongside seven targeted live scenarios and a browser apply check. The earlier 49-case results below describe the preceding QA round; they are not new December tests.
+
 ## Prototype revision November 23 2026
 
 **Reviewer links:** [Live prototype](https://reflow-training-coach.replit.app) · [GitHub source](https://github.com/bernardobradley25/genai-practice)

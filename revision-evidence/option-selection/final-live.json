@@ -1,0 +1,144 @@
+[
+  {
+    "selection": "option 1 then",
+    "expected": 1,
+    "response": {
+      "status": 200,
+      "text": "",
+      "proposal": {
+        "impact": "Accepting the missed easy run preserves recovery around Wednesday soccer and keeps Thursday’s steady run and Saturday’s long easy run unchanged.",
+        "changes": [
+          {
+            "sport": "Run",
+            "day": "Tuesday",
+            "time": "7:00 AM",
+            "title": "Easy run",
+            "detail": "35 min · conversational",
+            "status": "missed",
+            "sessionId": "tue"
+          }
+        ]
+      },
+      "errors": []
+    },
+    "pass": true,
+    "failure": ""
+  },
+  {
+    "selection": "1",
+    "expected": 1,
+    "response": {
+      "status": 200,
+      "text": "",
+      "proposal": {
+        "impact": "Accepting the missed easy run preserves recovery around Wednesday soccer and keeps the Thursday steady run and Saturday long easy run intact.",
+        "changes": [
+          {
+            "sport": "Run",
+            "day": "Tuesday",
+            "time": "7:00 AM",
+            "title": "Easy run",
+            "detail": "35 min · conversational",
+            "status": "missed",
+            "sessionId": "tue"
+          }
+        ]
+      },
+      "errors": []
+    },
+    "pass": true,
+    "failure": ""
+  },
+  {
+    "selection": "the first one",
+    "expected": 1,
+    "response": {
+      "status": 200,
+      "text": "",
+      "proposal": {
+        "impact": "Accept the missed easy run and preserve Wednesday soccer, Thursday’s steady run, and Saturday’s long easy run as planned.",
+        "changes": [
+          {
+            "sport": "Run",
+            "day": "Tuesday",
+            "time": "7:00 AM",
+            "title": "Easy run",
+            "detail": "35 min · conversational",
+            "status": "missed",
+            "sessionId": "tue"
+          }
+        ]
+      },
+      "errors": []
+    },
+    "pass": true,
+    "failure": ""
+  },
+  {
+    "selection": "go with option 2",
+    "expected": 2,
+    "response": {
+      "status": 200,
+      "text": "",
+      "proposal": {
+        "impact": "Tuesday’s missed easy run is recorded. Thursday becomes a shorter 30-minute controlled run at its existing 6:45 AM start, preserving Wednesday soccer and Saturday’s long easy run.",
+        "changes": [
+          {
+            "sport": "Run",
+            "day": "Tuesday",
+            "time": "7:00 AM",
+            "title": "Easy run",
+            "detail": "35 min · conversational",
+            "status": "missed",
+            "sessionId": "tue"
+          },
+          {
+            "sport": "Run",
+            "day": "Thursday",
+            "time": "6:45 AM",
+            "title": "Steady run",
+            "detail": "30 min · controlled",
+            "status": "planned",
+            "sessionId": "thu"
+          }
+        ]
+      },
+      "errors": []
+    },
+    "pass": true,
+    "failure": ""
+  },
+  {
+    "selection": "maybe option 1",
+    "expected": 0,
+    "response": {
+      "status": 200,
+      "text": "That’s a sensible conservative choice: record Tuesday’s easy run as missed, then keep Wednesday soccer, Thursday’s 40-minute steady run, and Saturday’s 60-minute long easy run as planned. It avoids stacking extra running around soccer and protects recovery.\n\nDo you like this plan?",
+      "errors": []
+    },
+    "pass": true,
+    "failure": ""
+  },
+  {
+    "selection": "option 3",
+    "expected": 0,
+    "response": {
+      "status": 200,
+      "text": "I only outlined Options 1 and 2, so there isn’t an Option 3 yet.\n\nA third path could be: **extend Saturday’s long easy run by about 15–20 minutes** to partly replace Tuesday’s easy volume, while keeping it relaxed. The trade-off is a longer long run, so I’d only use it if you feel well recovered after Wednesday soccer and Thursday’s steady run.\n\nDo you want that as Option 3, or would you prefer a shorter Thursday instead?",
+      "errors": []
+    },
+    "pass": true,
+    "failure": ""
+  },
+  {
+    "selection": "option 1 or 2",
+    "expected": 0,
+    "response": {
+      "status": 200,
+      "text": "I recommend **Option 1**: no make-up. Keep Wednesday soccer, Thursday’s 40-minute steady run, and Saturday’s 60-minute long easy run as planned.\n\nIt protects recovery and avoids turning the missed easy run into extra stress around soccer and the long run.",
+      "errors": []
+    },
+    "pass": true,
+    "failure": ""
+  }
+]

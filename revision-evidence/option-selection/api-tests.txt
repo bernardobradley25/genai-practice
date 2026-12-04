@@ -1,0 +1,23 @@
+✔ API permits a valid explicit change (47.262667ms)
+✔ API blocks strength and soccer overlap before a card is sent (4.468209ms)
+✔ API blocks an invalid time (3.677125ms)
+✔ API blocks a zero duration (4.026792ms)
+✔ API keeps exploration read only (3.441583ms)
+✔ API rejects empty input (2.329292ms)
+✔ API preserves the failure contract when AI is unavailable (3.656ms)
+✔ API rejects whitespace-only messages before using AI (2.486292ms)
+✔ API rejects duplicate sessions in the supplied week (1.613625ms)
+✔ API accepts a nonoverlapping strength move with its stable session ID (2.50625ms)
+✔ API caps concurrent calls and releases capacity when visitors stop (325.639375ms)
+✔ API offers the review tool for natural reschedule wording (5.97225ms)
+✔ API accepts ordinary agreement to a specific recommendation (5.254875ms)
+✔ API preserves Swim and accepts the updated calendar in follow-up chat (6.605583ms)
+✔ API can stage an explicitly reported completed replacement activity (2.366375ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 492.544875

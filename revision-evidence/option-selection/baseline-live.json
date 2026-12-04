@@ -1,0 +1,13 @@
+[
+  {
+    "selection": "option 1 then",
+    "expected": 1,
+    "response": {
+      "status": 200,
+      "text": "Great—go with **no make-up**: leave Tuesday’s easy run missed, and keep Wednesday soccer, Thursday’s 40-minute steady run, and Saturday’s 60-minute long easy run as planned.\n\nThis protects the long run and avoids cramming extra work into the week.",
+      "errors": []
+    },
+    "pass": false,
+    "failure": "missing review card"
+  }
+]
